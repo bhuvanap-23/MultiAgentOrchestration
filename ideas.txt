@@ -1,0 +1,2 @@
+How AI agents automate software testing
+How continuous integration helps developers catch regressions

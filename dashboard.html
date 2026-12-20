@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Content lab</title>
+<style>
+body{font:16px system-ui;color:#163344;background:#f3f6f7;margin:5% auto;width:min(94%,1000px)}
+h1{letter-spacing:-1px}select{width:100%;font:inherit;padding:12px}
+section{background:white;padding:22px;margin:16px 0;border-radius:12px;overflow:auto}
+table{border-collapse:collapse;width:100%}td,th{text-align:left;border-bottom:1px solid #dde7e8;padding:10px}
+pre{white-space:pre-wrap;font:inherit;line-height:1.65}a,b{color:#086960}
+</style>
+<b>CONTENT LAB / LOCAL RUNS</b><h1>Pipeline comparison</h1>
+<p>Run the CLI or use <a href="/docs">the API</a>, then refresh to see your latest results.</p>
+<select aria-label="Run"></select><div id="results"></div>
+<script>
+const choose=document.querySelector("select"), panel=document.querySelector("#results");
+function add(parent,tag,text){let n=document.createElement(tag);n.textContent=text??"";parent.append(n);return n}
+function show(r){
+ panel.replaceChildren();
+ if(!r){add(panel,"p","No saved runs yet.");return}
+ add(panel,"h2",r.brief.idea);
+ add(panel,"b",r.mode+" / "+r.status);
+ add(panel,"p",r.mode==="fixtures"?"Simulation only. Sample scores and local timings do not measure model performance.":"A dash means unavailable. Judge costs are separate.");
+ let table=add(add(panel,"section"),"table"), h=add(table,"tr");
+ for(let s of ["Run","Calls","Searches","Tokens","ms","USD","LinkedIn","Blog"])add(h,"th",s);
+ for(let k of ["pipeline","single","single_with_evidence","evaluation"]){
+ if(!r[k])continue;
+ let m=r[k].metrics,t=add(table,"tr"),scores=r.evaluation?.result;
+ for(let v of [k,m.model_calls,m.searches,m.total_tokens,m.wall_ms,m.cost_usd?.toFixed(5),scores?.linkedin?.[k]?.weighted,scores?.blog?.[k]?.weighted])add(t,"td",v??"—")
+ }
+ for(let p of ["linkedin","blog"]){
+ let b=r.pipeline.result?.[p];if(!b)continue;
+ let box=add(panel,"section");add(box,"b",p.toUpperCase()+" / "+b.status+" / v"+b.version);
+ add(box,"pre",r.outputs?.[p]??"No approved output");
+ }
+ let d=add(panel,"details");add(d,"summary","Full report and execution history");add(d,"pre",JSON.stringify(r,null,2))
+}
+fetch("/reports").then(r=>r.json()).then(data=>{
+ data.forEach((r,i)=>choose.add(new Option(r.mode+" · "+r.brief.idea+" · "+r.run_id.slice(0,8),i)));
+ choose.onchange=()=>show(data[choose.value]);show(data[0])
+})
+</script></html>

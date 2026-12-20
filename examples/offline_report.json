@@ -1,0 +1,598 @@
+{
+  "mode": "fixtures",
+  "model": null,
+  "experiment_id": "ace5292f-5929-42c4-9e8a-4a6a62385af6",
+  "run_id": "ad9f7ae0-368a-421e-bda1-23c3f2366dd1",
+  "brief": {
+    "idea": "How AI agents automate software testing",
+    "audience": "Software engineers",
+    "tone": "Professional and conversational",
+    "word_limits": {
+      "linkedin": 200,
+      "blog": 1200
+    }
+  },
+  "pipeline": {
+    "result": {
+      "experiment_id": "ace5292f-5929-42c4-9e8a-4a6a62385af6",
+      "run_id": "ad9f7ae0-368a-421e-bda1-23c3f2366dd1",
+      "brief": {
+        "idea": "How AI agents automate software testing",
+        "audience": "Software engineers",
+        "tone": "Professional and conversational",
+        "word_limits": {
+          "linkedin": 200,
+          "blog": 1200
+        }
+      },
+      "valid": true,
+      "validation_feedback": "Fixture",
+      "evidence": [
+        {
+          "claim": "Tests can be run with tools.",
+          "url": "https://example.org/testing",
+          "excerpt": "A testing tool can run test cases. Developers check their coverage."
+        }
+      ],
+      "linkedin": {
+        "draft": "What should a test check? A tool can run the test, but a developer still needs to check what it covers.",
+        "version": 2,
+        "review": {
+          "score": 90,
+          "facts_passed": true,
+          "approved": true,
+          "issues": [],
+          "version": 2
+        },
+        "plan": null,
+        "extra_evidence": [
+          {
+            "claim": "Tests can be run with tools.",
+            "url": "https://example.org/testing",
+            "excerpt": "A testing tool can run test cases. Developers check their coverage."
+          }
+        ],
+        "extra_searches": 1,
+        "history": [
+          {
+            "draft": "Automation cuts testing time by 90%.",
+            "review": {
+              "score": 55,
+              "facts_passed": false,
+              "approved": false,
+              "issues": [
+                "Unsupported 90% figure"
+              ],
+              "version": 1
+            },
+            "plan": {
+              "action": "revise",
+              "queries": [],
+              "instructions": [
+                "Remove unsupported figure and include an example."
+              ]
+            }
+          }
+        ],
+        "status": "approved"
+      },
+      "blog": {
+        "draft": "# Testing a payment API\n\nRun a test for a declined card. Check that the test verifies the response and the account balance. A passing test alone cannot tell you which cases you forgot.",
+        "version": 1,
+        "review": {
+          "score": 90,
+          "facts_passed": true,
+          "approved": true,
+          "issues": [],
+          "version": 1
+        },
+        "plan": null,
+        "extra_evidence": [],
+        "extra_searches": 0,
+        "history": [],
+        "status": "approved"
+      },
+      "metrics": [
+        {
+          "call_id": "444e29d6-42e1-4339-8358-c2bf220ab962",
+          "agent": "search",
+          "branch": "shared",
+          "kind": "search",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.016
+        },
+        {
+          "call_id": "d71fd28a-09ae-4a82-bbca-17f6f06a6aec",
+          "agent": "research",
+          "branch": "shared",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.087
+        },
+        {
+          "call_id": "5c8fc732-0f7c-4838-b20f-857f9ece0955",
+          "agent": "blog_writer",
+          "branch": "blog",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.584
+        },
+        {
+          "call_id": "4d4afe19-27ff-4779-beeb-913a8ba3cf5d",
+          "agent": "reviewer",
+          "branch": "blog",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.174
+        },
+        {
+          "call_id": "71683f45-f15f-483c-9f97-90d2b9d77a53",
+          "agent": "linkedin_writer",
+          "branch": "linkedin",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.033
+        },
+        {
+          "call_id": "62214499-4482-463c-a106-22b25dffcf93",
+          "agent": "reviewer",
+          "branch": "linkedin",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.021
+        },
+        {
+          "call_id": "20442ef8-9146-4fe2-b265-75c544f6cc40",
+          "agent": "editor",
+          "branch": "linkedin",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.025
+        },
+        {
+          "call_id": "38fe2fe6-8781-4a6b-ae92-a09d182560ab",
+          "agent": "search",
+          "branch": "linkedin",
+          "kind": "search",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.009
+        },
+        {
+          "call_id": "aad8b4ac-81fe-4055-88fb-fffd84f815e4",
+          "agent": "research",
+          "branch": "linkedin",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.019
+        },
+        {
+          "call_id": "9a510338-c97f-4e05-99bb-5d72f639b215",
+          "agent": "editor",
+          "branch": "linkedin",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.016
+        },
+        {
+          "call_id": "a20e672f-f461-494e-af18-198f7c15c23c",
+          "agent": "linkedin_writer",
+          "branch": "linkedin",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.015
+        },
+        {
+          "call_id": "3d28cf9c-b273-4e17-8fe1-3e8d35e24d6f",
+          "agent": "reviewer",
+          "branch": "linkedin",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.017
+        }
+      ]
+    },
+    "metrics": {
+      "wall_ms": 11.111,
+      "model_calls": 10,
+      "searches": 2,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost_usd": null,
+      "events": [
+        {
+          "call_id": "444e29d6-42e1-4339-8358-c2bf220ab962",
+          "agent": "search",
+          "branch": "shared",
+          "kind": "search",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.016
+        },
+        {
+          "call_id": "d71fd28a-09ae-4a82-bbca-17f6f06a6aec",
+          "agent": "research",
+          "branch": "shared",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.087
+        },
+        {
+          "call_id": "5c8fc732-0f7c-4838-b20f-857f9ece0955",
+          "agent": "blog_writer",
+          "branch": "blog",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.584
+        },
+        {
+          "call_id": "4d4afe19-27ff-4779-beeb-913a8ba3cf5d",
+          "agent": "reviewer",
+          "branch": "blog",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.174
+        },
+        {
+          "call_id": "71683f45-f15f-483c-9f97-90d2b9d77a53",
+          "agent": "linkedin_writer",
+          "branch": "linkedin",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.033
+        },
+        {
+          "call_id": "62214499-4482-463c-a106-22b25dffcf93",
+          "agent": "reviewer",
+          "branch": "linkedin",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.021
+        },
+        {
+          "call_id": "20442ef8-9146-4fe2-b265-75c544f6cc40",
+          "agent": "editor",
+          "branch": "linkedin",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.025
+        },
+        {
+          "call_id": "38fe2fe6-8781-4a6b-ae92-a09d182560ab",
+          "agent": "search",
+          "branch": "linkedin",
+          "kind": "search",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.009
+        },
+        {
+          "call_id": "aad8b4ac-81fe-4055-88fb-fffd84f815e4",
+          "agent": "research",
+          "branch": "linkedin",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.019
+        },
+        {
+          "call_id": "9a510338-c97f-4e05-99bb-5d72f639b215",
+          "agent": "editor",
+          "branch": "linkedin",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.016
+        },
+        {
+          "call_id": "a20e672f-f461-494e-af18-198f7c15c23c",
+          "agent": "linkedin_writer",
+          "branch": "linkedin",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.015
+        },
+        {
+          "call_id": "3d28cf9c-b273-4e17-8fe1-3e8d35e24d6f",
+          "agent": "reviewer",
+          "branch": "linkedin",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.017
+        }
+      ]
+    }
+  },
+  "outputs": {
+    "linkedin": "What should a test check? A tool can run the test, but a developer still needs to check what it covers.",
+    "blog": "# Testing a payment API\n\nRun a test for a declined card. Check that the test verifies the response and the account balance. A passing test alone cannot tell you which cases you forgot."
+  },
+  "status": "approved",
+  "single": {
+    "result": {
+      "linkedin": "What should a test check? A tool can run the test, but a developer still needs to check what it covers.",
+      "blog": "# Testing a payment API\n\nRun a test for a declined card. Check that the test verifies the response and the account balance. A passing test alone cannot tell you which cases you forgot."
+    },
+    "metrics": {
+      "wall_ms": 0.05,
+      "model_calls": 1,
+      "searches": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost_usd": null,
+      "events": [
+        {
+          "call_id": "17dc64a4-3703-4421-a08e-861a44d084e0",
+          "agent": "baseline",
+          "branch": "shared",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.039
+        }
+      ]
+    }
+  },
+  "single_with_evidence": {
+    "result": {
+      "linkedin": "What should a test check? A tool can run the test, but a developer still needs to check what it covers.",
+      "blog": "# Testing a payment API\n\nRun a test for a declined card. Check that the test verifies the response and the account balance. A passing test alone cannot tell you which cases you forgot."
+    },
+    "metrics": {
+      "wall_ms": 0.024,
+      "model_calls": 1,
+      "searches": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost_usd": null,
+      "events": [
+        {
+          "call_id": "d73da817-d88a-4b82-a993-833b8ffb9193",
+          "agent": "baseline",
+          "branch": "shared",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.016
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "result": {
+      "blog": {
+        "single": {
+          "accuracy": 80,
+          "relevance": 80,
+          "clarity": 80,
+          "engagement": 80,
+          "originality": 80,
+          "completeness": 80,
+          "platform_fit": 80,
+          "explanation": "Fixed demonstration value",
+          "weighted": 80.0,
+          "words": 34,
+          "within_limit": true
+        },
+        "single_with_evidence": {
+          "accuracy": 80,
+          "relevance": 80,
+          "clarity": 80,
+          "engagement": 80,
+          "originality": 80,
+          "completeness": 80,
+          "platform_fit": 80,
+          "explanation": "Fixed demonstration value",
+          "weighted": 80.0,
+          "words": 34,
+          "within_limit": true
+        },
+        "pipeline": {
+          "accuracy": 80,
+          "relevance": 80,
+          "clarity": 80,
+          "engagement": 80,
+          "originality": 80,
+          "completeness": 80,
+          "platform_fit": 80,
+          "explanation": "Fixed demonstration value",
+          "weighted": 80.0,
+          "words": 34,
+          "within_limit": true
+        }
+      },
+      "linkedin": {
+        "single_with_evidence": {
+          "accuracy": 80,
+          "relevance": 80,
+          "clarity": 80,
+          "engagement": 80,
+          "originality": 80,
+          "completeness": 80,
+          "platform_fit": 80,
+          "explanation": "Fixed demonstration value",
+          "weighted": 80.0,
+          "words": 21,
+          "within_limit": true
+        },
+        "pipeline": {
+          "accuracy": 80,
+          "relevance": 80,
+          "clarity": 80,
+          "engagement": 80,
+          "originality": 80,
+          "completeness": 80,
+          "platform_fit": 80,
+          "explanation": "Fixed demonstration value",
+          "weighted": 80.0,
+          "words": 21,
+          "within_limit": true
+        },
+        "single": {
+          "accuracy": 80,
+          "relevance": 80,
+          "clarity": 80,
+          "engagement": 80,
+          "originality": 80,
+          "completeness": 80,
+          "platform_fit": 80,
+          "explanation": "Fixed demonstration value",
+          "weighted": 80.0,
+          "words": 21,
+          "within_limit": true
+        }
+      }
+    },
+    "metrics": {
+      "wall_ms": 0.213,
+      "model_calls": 6,
+      "searches": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost_usd": null,
+      "events": [
+        {
+          "call_id": "3cb8dda4-50b1-4b35-ac57-7613d0ebdbb4",
+          "agent": "judge",
+          "branch": "blog",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.022
+        },
+        {
+          "call_id": "bcadadc1-6012-4755-8077-31ae7b9da7d9",
+          "agent": "judge",
+          "branch": "blog",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.01
+        },
+        {
+          "call_id": "0fd7726c-1f43-4046-ac03-199b8cc9b27a",
+          "agent": "judge",
+          "branch": "blog",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.008
+        },
+        {
+          "call_id": "38bbb442-ab50-4f36-baaf-2bb234da680e",
+          "agent": "judge",
+          "branch": "linkedin",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.007
+        },
+        {
+          "call_id": "cd1e5e84-94d6-451e-a1cd-cf04b8ff8f95",
+          "agent": "judge",
+          "branch": "linkedin",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.006
+        },
+        {
+          "call_id": "ef4b1f24-ae18-4980-b6b3-8537888ae8e4",
+          "agent": "judge",
+          "branch": "linkedin",
+          "kind": "model",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost_usd": null,
+          "status": "ok",
+          "latency_ms": 0.006
+        }
+      ]
+    }
+  }
+}
