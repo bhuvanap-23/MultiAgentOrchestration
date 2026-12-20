@@ -34,8 +34,6 @@ python main.py --live --benchmark --idea "How AI agents automate software testin
 
 The first command generates only. The second runs a new pipeline plus two single-call baselines and up to six judge calls. You may also set --audience and --tone. The brief specifies maximums of 200 and 1200 whitespace-separated words. Only approved pipeline outputs are exported as Markdown. Unapproved drafts remain in the report. Inspect validation_feedback if no usable evidence is found. A failed provider call stops its workflow and records the exception class and available metrics. Check credentials, model access, account limits and network before retrying.
 
-Enter your actual USD rates per million input, cached input and output tokens and USD per basic search in .env for estimated cost. Unknown rates or unavailable usage produce null totals. Estimates exclude any provider fees beyond these configured rates. No SDK retries are enabled.
-
 ## 3. Follow the code
 
 1. main.py creates an experiment ID, run ID, brief and separate content dictionaries through state.py. config.py loads provider settings. provider.py handles model responses and snippets. metrics.py times each external call, including failures.
