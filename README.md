@@ -1,6 +1,6 @@
 # Five-agent content pipeline
 
-Python 3.11+ · LangGraph · local JSON reports. Tested on Python 3.12. Use a terminal in the extracted content_pipeline folder.
+Python 3.11+ · LangGraph · local JSON reports. Tested on Python 3.12.
 
 ## Overview
 
