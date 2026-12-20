@@ -2,6 +2,13 @@
 
 Python 3.11+ · LangGraph · local JSON reports. Tested on Python 3.12. Use a terminal in the extracted content_pipeline folder.
 
+## Overview
+
+A multi-agent AI system built using Python and LangGraph that transforms a single idea into a LinkedIn post and a technical blog. Five specialized agents collaborate to research, generate, review, and refine content through parallel execution, shared state management, dynamic routing, and iterative feedback loops. The system also includes a FastAPI backend and an execution dashboard for tracking agent activity, latency, token usage, and content quality.
+
+## Architecture
+<img width="2408" height="2382" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/a869c0d6-c15c-4c49-8cc8-7ba1d8194693" />
+
 ## 1. Run a simulation first
 
 ```bash
